@@ -1,0 +1,35 @@
+{
+  "name": "links-dashboard",
+  "version": "0.3.4",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wxt",
+    "check": "tsc --noEmit",
+    "build": "wxt build",
+    "firefox": "wxt build -b firefox",
+    "postinstall": "wxt prepare",
+    "package": "wxt zip && wxt zip -b firefox",
+    "test": "node --experimental-strip-types --test tests/*.test.mjs",
+    "e2e": "node tests/browser.mjs",
+    "profiles": "node tests/profiles.mjs"
+  },
+  "dependencies": {
+    "idb": "^8.0.4",
+    "lucide-react": "^1.91.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.3.10",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@wxt-dev/module-react": "^1.2.2",
+    "playwright-core": "^1.66.0",
+    "prettier": "^3.10.3",
+    "typescript": "^7.0.2",
+    "wxt": "^0.21.5"
+  }
+}

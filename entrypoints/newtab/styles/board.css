@@ -1,0 +1,263 @@
+.pins {
+  padding: 19px 0 0;
+  gap: 9px;
+  overflow-x: auto;
+  scrollbar-width: thin;
+}
+.pins.merged {
+  flex-wrap: wrap;
+}
+.pins > * {
+  flex: none;
+}
+.pins > b {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--soft);
+  font-weight: 550;
+  margin-right: 5px;
+  font-size: 13px;
+}
+.pins > b svg {
+  width: 16px;
+  color: var(--blue);
+  transform: rotate(32deg);
+}
+.pin {
+  height: 42px;
+  width: 42px;
+  padding: 0;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+.pin img {
+  width: 22px;
+  height: 22px;
+}
+.pin.label {
+  width: auto;
+  max-width: 210px;
+  padding: 0 13px;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 550;
+}
+.pin.label img {
+  width: 19px;
+  height: 19px;
+}
+.pins .icon {
+  border: 1px dashed var(--edge);
+  height: 39px;
+  width: 39px;
+  border-radius: 12px;
+}
+.small .pins {
+  padding-top: 12px;
+  gap: 7px;
+}
+.small .pin,
+.small .pins .icon {
+  height: 35px;
+}
+.small .pin:not(.label) {
+  width: 35px;
+}
+.small .pin img {
+  width: 19px;
+  height: 19px;
+}
+#board {
+  display: grid;
+  gap: var(--space);
+  margin-top: var(--space);
+}
+.col {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space);
+}
+section {
+  padding: var(--pad);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  box-shadow: 0 2px 4px #00000006;
+}
+.heading {
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+.heading button {
+  height: 29px;
+}
+.title {
+  font-weight: 600;
+  font-size: 16px;
+  letter-spacing: -0.25px;
+  padding: 0;
+  border: 0;
+  gap: 9px;
+}
+.title:hover {
+  background: transparent;
+  color: var(--blue);
+}
+.title i {
+  flex: none;
+  display: grid;
+  place-items: center;
+  background: color-mix(in srgb, var(--tint) 14%, transparent);
+  border-radius: 8px;
+  width: 29px;
+  height: 29px;
+  color: var(--tint);
+}
+.day .title i svg {
+  filter: brightness(0.7);
+}
+.title i svg {
+  stroke-width: 2;
+}
+.title > svg {
+  width: 14px;
+  color: var(--muted);
+}
+.title em {
+  font-size: 12px;
+  color: var(--muted);
+  font-weight: 500;
+  letter-spacing: 0;
+  font-style: normal;
+  font-variant-numeric: tabular-nums;
+}
+.actions {
+  gap: 2px;
+  margin-left: 4px;
+}
+.actions .icon {
+  width: 28px;
+  color: var(--muted);
+}
+.actions .icon:hover {
+  color: var(--ink);
+}
+.actions svg {
+  width: 16px;
+}
+.actions button:last-child svg {
+  width: 19px;
+  height: 19px;
+}
+@media (hover: hover) and (pointer: fine) {
+  .actions button:not(:last-child) {
+    opacity: 0;
+    transition: opacity 0.15s;
+  }
+  section:is(:hover, :focus-within) .actions button,
+  .edit section .actions button {
+    opacity: 1;
+  }
+}
+.fold .heading {
+  margin: 0;
+}
+.fold .title > svg {
+  transform: rotate(-90deg);
+}
+.small .title {
+  font-size: 15px;
+}
+.small .heading {
+  margin-bottom: 8px;
+}
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--gap);
+}
+.link {
+  height: var(--h);
+  background: var(--chip);
+  border: 1px solid color-mix(in srgb, var(--edge) 62%, transparent);
+  padding: 0 10px;
+  max-width: 100%;
+  font-size: 13.5px;
+  font-weight: 450;
+}
+.small .link {
+  padding: 0 8px;
+  font-size: 13px;
+}
+.link:hover,
+.pin:hover {
+  background: var(--hover);
+  border-color: color-mix(in srgb, var(--blue) 60%, transparent);
+}
+.link img {
+  width: var(--logo);
+  height: var(--logo);
+}
+img.light {
+  filter: brightness(0) invert(1);
+}
+.day img.light {
+  filter: brightness(0.17);
+}
+body:not(.day) img.bright {
+  filter: brightness(1.38);
+}
+.list {
+  display: grid;
+  gap: 1px;
+  grid-template-columns: minmax(0, 1fr);
+}
+.list a {
+  justify-content: flex-start;
+  background: none;
+  border: 0;
+}
+.letter {
+  font-weight: 650;
+  font-size: 11px;
+  width: 18px;
+  flex: none;
+  background: var(--wash);
+  color: var(--blue);
+  border-radius: 5px;
+  line-height: 18px;
+  text-align: center;
+}
+.pin .letter {
+  width: 23px;
+  line-height: 23px;
+  font-size: 14px;
+}
+.edit a[data-id] {
+  border: 1px dashed var(--blue);
+}
+.edit-note {
+  color: var(--blue);
+  justify-content: space-between;
+  background: var(--wash);
+  margin-top: 12px;
+  padding: 3px 12px;
+  border-radius: 10px;
+}
+footer {
+  justify-content: space-between;
+  padding: 18px 0;
+  color: var(--muted);
+  font-size: 12px;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.empty {
+  padding: 44px 0;
+  text-align: center;
+  color: var(--soft);
+  grid-column: 1/-1;
+}

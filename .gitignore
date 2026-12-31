@@ -1,0 +1,12 @@
+node_modules/
+.wxt/
+.output/
+.env*
+*.log
+coverage/
+
+# Личные выгрузки и локальные профили браузера
+tabora-*.json
+backups/
+test-results/
+playwright-report/

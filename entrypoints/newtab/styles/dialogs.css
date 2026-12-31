@@ -1,0 +1,271 @@
+@keyframes enter {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+}
+dialog {
+  background: var(--popup);
+  border: 1px solid var(--edge);
+  border-radius: 18px;
+  width: min(460px, 95vw);
+  padding: 22px;
+  color: inherit;
+  box-shadow: var(--shadow);
+  max-height: 92vh;
+  scrollbar-width: thin;
+}
+dialog[open] {
+  animation: enter 0.14s ease-out;
+}
+dialog::backdrop {
+  background: #07070e9c;
+  backdrop-filter: blur(5px);
+}
+.row {
+  justify-content: space-between;
+  gap: 8px;
+}
+h2,
+h3 {
+  font-size: 19px;
+  margin: 0;
+  letter-spacing: -0.3px;
+}
+h3 {
+  font-size: 15px;
+  margin-top: 8px;
+}
+form,
+.options,
+.scroll {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+label,
+dialog p,
+.popup p {
+  font-size: 13px;
+  color: var(--soft);
+}
+dialog p,
+.popup p {
+  margin: 0;
+  line-height: 1.55;
+}
+form input:not([type="checkbox"], [type="radio"], [type="range"]),
+select {
+  background: var(--bg);
+  color: var(--ink);
+  border: 1px solid var(--edge);
+  border-radius: 9px;
+  padding: 9px 10px;
+  width: 100%;
+  margin-top: 5px;
+  font-size: 14px;
+}
+dialog input[type="color"] {
+  height: 32px;
+  width: 55px !important;
+  padding: 2px !important;
+}
+.danger,
+[role="alert"] {
+  color: var(--alert);
+  overflow-wrap: anywhere;
+}
+.end {
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 6px;
+  flex-wrap: wrap;
+}
+.end .danger {
+  margin-right: auto;
+}
+.check {
+  gap: 9px;
+  cursor: pointer;
+  font-size: 14px;
+  color: var(--ink);
+}
+.check input {
+  margin: 0;
+  width: 16px;
+  height: 16px;
+  flex: none;
+}
+.popup {
+  width: 350px;
+  padding: 19px;
+  background: var(--surface);
+}
+.popup .mark {
+  font-size: 19px;
+}
+.popup img {
+  width: 27px;
+  height: 27px;
+}
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: 22px;
+  transform: translateX(-50%);
+  background: var(--popup);
+  color: var(--ink);
+  border: 1px solid var(--edge);
+  padding: 8px 18px;
+  box-shadow: var(--shadow);
+  border-radius: 12px;
+  z-index: 5;
+  height: auto;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.toast button {
+  color: var(--blue);
+}
+.choices,
+.symbols {
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.choices > * {
+  flex: 1;
+  min-width: 100px;
+}
+.choices > button {
+  min-width: max-content;
+}
+.scroll {
+  overflow: auto;
+  max-height: 44vh;
+  overflow-wrap: anywhere;
+  padding: 4px;
+}
+.symbols {
+  justify-content: start;
+  gap: 3px;
+}
+.symbols label {
+  position: relative;
+  cursor: pointer;
+}
+.symbols input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  margin: 0;
+  cursor: pointer;
+}
+.symbols svg {
+  width: 31px;
+  height: 31px;
+  padding: 6px;
+  border-radius: 7px;
+}
+.symbols input:checked + svg,
+.symbols input:focus-visible + svg {
+  background: var(--accent);
+  color: white;
+}
+.modal-prefs {
+  width: min(535px, 95vw);
+}
+.categories {
+  padding: 4px;
+  border-radius: 11px;
+  background: var(--bg);
+  overflow: auto;
+  gap: 2px;
+}
+.categories button {
+  font-size: 13px;
+  font-weight: 550;
+  flex: 1 0 auto;
+  height: 33px;
+  color: var(--soft);
+}
+.categories button[aria-pressed="true"] {
+  background: var(--wash);
+  color: var(--blue);
+}
+.options {
+  min-height: 188px;
+  padding: 4px;
+}
+.visit-setting {
+  border-top: 1px solid var(--line);
+  padding: 12px 0 0;
+}
+.visit-setting + .visit-setting {
+  margin-top: 14px;
+}
+.icon-upload img {
+  width: 24px;
+  height: 24px;
+}
+.icon-upload p {
+  font-size: 12px;
+  margin-top: 6px;
+}
+.brand-picker > .normal {
+  width: 100%;
+  justify-content: flex-start;
+}
+.brand-picker > .normal svg:last-child {
+  margin-left: auto;
+}
+.brand-list {
+  padding: 8px;
+  border: 1px solid var(--edge);
+  border-radius: 11px;
+  margin-top: 6px;
+}
+.brand-list > div {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  max-height: 152px;
+  overflow: auto;
+}
+.brand-list button {
+  justify-content: flex-start;
+  font-size: 13px;
+}
+.brand-list button[aria-pressed="true"] {
+  background: var(--wash);
+}
+.welcome {
+  text-align: center;
+  margin: clamp(35px, 15vh, 190px) auto 0;
+  max-width: 680px;
+}
+.welcome img {
+  width: 66px;
+  height: 66px;
+}
+.welcome h1 {
+  letter-spacing: -0.8px;
+  font-size: 29px;
+  margin: 18px auto 10px;
+}
+.welcome p {
+  color: var(--soft);
+  font-size: 15px;
+  margin-bottom: 26px;
+}
+.welcome .choices > * {
+  flex: 0 1 auto;
+  padding: 0 15px;
+  height: 39px;
+}
+.template {
+  white-space: normal;
+  height: auto;
+  min-height: 36px;
+  margin-top: 18px;
+  color: var(--blue);
+}

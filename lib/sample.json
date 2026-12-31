@@ -1,0 +1,469 @@
+[
+  {
+    "name": {
+      "ru": "Проекты",
+      "en": "Projects",
+      "fi": "Projektit"
+    },
+    "icon": "zap",
+    "color": "#b191ff",
+    "links": [
+      {
+        "n": "GitLab",
+        "u": "https://gitlab.com",
+        "pin": 2
+      },
+      {
+        "n": "Argo CD",
+        "u": "https://argoproj.github.io/cd/"
+      },
+      {
+        "n": "MediaWiki",
+        "u": "https://www.mediawiki.org"
+      },
+      {
+        "n": "Discourse",
+        "u": "https://discourse.org"
+      },
+      {
+        "n": "OpenStreetMap",
+        "u": "https://www.openstreetmap.org"
+      },
+      {
+        "n": "GitLab Docs",
+        "u": "https://docs.gitlab.com",
+        "pin": 0,
+        "caption": true
+      },
+      {
+        "n": "GitHub Docs",
+        "u": "https://docs.github.com",
+        "pin": 1,
+        "caption": true
+      },
+      {
+        "n": "Cloudflare Docs",
+        "u": "https://developers.cloudflare.com"
+      },
+      {
+        "n": "KVM",
+        "u": "https://linux-kvm.org"
+      },
+      {
+        "n": "Figma Help",
+        "u": "https://help.figma.com"
+      },
+      {
+        "n": "Docker Docs",
+        "u": "https://docs.docker.com"
+      },
+      {
+        "n": "WXT",
+        "u": "https://wxt.dev"
+      }
+    ],
+    "space": 1,
+    "side": 0
+  },
+  {
+    "name": {
+      "ru": "Инфраструктура",
+      "en": "Infrastructure",
+      "fi": "Infrastruktuuri"
+    },
+    "icon": "server",
+    "color": "#52c8ff",
+    "links": [
+      {
+        "n": "Cloudflare",
+        "u": "https://dash.cloudflare.com"
+      },
+      {
+        "n": "AWS",
+        "u": "https://aws.amazon.com"
+      },
+      {
+        "n": "Proxmox",
+        "u": "https://proxmox.com"
+      },
+      {
+        "n": "Docker",
+        "u": "https://hub.docker.com"
+      },
+      {
+        "n": "Portainer",
+        "u": "https://portainer.io"
+      },
+      {
+        "n": "Hetzner",
+        "u": "https://console.hetzner.cloud"
+      },
+      {
+        "n": "Redis",
+        "u": "https://redis.io"
+      },
+      {
+        "n": "MongoDB",
+        "u": "https://mongodb.com"
+      },
+      {
+        "n": "Supabase",
+        "u": "https://supabase.com"
+      },
+      {
+        "n": "DigitalOcean",
+        "u": "https://cloud.digitalocean.com"
+      },
+      {
+        "n": "K8s",
+        "u": "https://kubernetes.io"
+      }
+    ],
+    "space": 1,
+    "side": 1
+  },
+  {
+    "name": {
+      "ru": "Разработка",
+      "en": "Development",
+      "fi": "Kehitys"
+    },
+    "icon": "code-xml",
+    "color": "#52dfac",
+    "links": [
+      {
+        "n": "GitHub",
+        "u": "https://github.com",
+        "pin": 3
+      },
+      {
+        "n": "MDN",
+        "u": "https://developer.mozilla.org"
+      },
+      {
+        "n": "npm",
+        "u": "https://npmjs.com"
+      },
+      {
+        "n": "React",
+        "u": "https://react.dev"
+      },
+      {
+        "n": "Next.js",
+        "u": "https://nextjs.org"
+      },
+      {
+        "n": "Vite",
+        "u": "https://vite.dev"
+      },
+      {
+        "n": "Tailwind",
+        "u": "https://tailwindcss.com"
+      },
+      {
+        "n": "CodePen",
+        "u": "https://codepen.io"
+      },
+      {
+        "n": "Postman",
+        "u": "https://postman.com"
+      },
+      {
+        "n": "Storybook",
+        "u": "https://storybook.js.org"
+      },
+      {
+        "n": "Vercel",
+        "u": "https://vercel.com"
+      }
+    ],
+    "space": 1,
+    "side": 0
+  },
+  {
+    "name": {
+      "ru": "Мониторинг",
+      "en": "Monitoring",
+      "fi": "Valvonta"
+    },
+    "icon": "activity",
+    "color": "#ff927d",
+    "links": [
+      {
+        "n": "Grafana",
+        "u": "https://grafana.com",
+        "pin": 12
+      },
+      {
+        "n": "Sentry",
+        "u": "https://sentry.io"
+      },
+      {
+        "n": "Uptime",
+        "u": "https://uptimerobot.com"
+      },
+      {
+        "n": "Prometheus",
+        "u": "https://prometheus.io"
+      },
+      {
+        "n": "Kibana",
+        "u": "https://www.elastic.co/kibana"
+      },
+      {
+        "n": "Loki",
+        "u": "https://grafana.com/oss/loki/"
+      },
+      {
+        "n": "Datadog",
+        "u": "https://datadoghq.com"
+      },
+      {
+        "n": "Zabbix",
+        "u": "https://zabbix.com"
+      },
+      {
+        "n": "Logs",
+        "u": "https://logtail.com"
+      }
+    ],
+    "space": 1,
+    "side": 1
+  },
+  {
+    "name": {
+      "ru": "Дизайн",
+      "en": "Design",
+      "fi": "Suunnittelu"
+    },
+    "icon": "pen-tool",
+    "color": "#fb8fd4",
+    "links": [
+      {
+        "n": "Figma",
+        "u": "https://figma.com",
+        "pin": 4
+      },
+      {
+        "n": "Dribbble",
+        "u": "https://dribbble.com"
+      },
+      {
+        "n": "Behance",
+        "u": "https://behance.net"
+      },
+      {
+        "n": "Coolors",
+        "u": "https://coolors.co"
+      },
+      {
+        "n": "Lucide",
+        "u": "https://lucide.dev"
+      },
+      {
+        "n": "Unsplash",
+        "u": "https://unsplash.com"
+      },
+      {
+        "n": "Canva",
+        "u": "https://canva.com"
+      },
+      {
+        "n": {
+          "ru": "Шрифты",
+          "en": "Fonts",
+          "fi": "Fontit"
+        },
+        "u": "https://fonts.google.com"
+      }
+    ],
+    "space": 1,
+    "side": 0
+  },
+  {
+    "name": {
+      "ru": "Инструменты",
+      "en": "Tools",
+      "fi": "Työkalut"
+    },
+    "icon": "blocks",
+    "color": "#67d9df",
+    "links": [
+      {
+        "n": "ChatGPT",
+        "u": "https://chatgpt.com",
+        "pin": 5
+      },
+      {
+        "n": "Claude",
+        "u": "https://claude.ai"
+      },
+      {
+        "n": "Gemini",
+        "u": "https://gemini.google.com"
+      },
+      {
+        "n": "DeepL",
+        "u": "https://deepl.com"
+      },
+      {
+        "n": "Notion",
+        "u": "https://notion.so"
+      },
+      {
+        "n": "Linear",
+        "u": "https://linear.app"
+      },
+      {
+        "n": "Trello",
+        "u": "https://trello.com"
+      },
+      {
+        "n": "Miro",
+        "u": "https://miro.com"
+      },
+      {
+        "n": "Jira",
+        "u": "https://www.atlassian.com/software/jira"
+      },
+      {
+        "n": "Slack",
+        "u": "https://slack.com"
+      },
+      {
+        "n": "Zoom",
+        "u": "https://zoom.us"
+      }
+    ],
+    "space": 1,
+    "side": 1
+  },
+  {
+    "name": {
+      "ru": "Личное",
+      "en": "Personal",
+      "fi": "Omat"
+    },
+    "icon": "coffee",
+    "color": "#ffc466",
+    "links": [
+      {
+        "n": "YouTube",
+        "u": "https://youtube.com",
+        "pin": 8
+      },
+      {
+        "n": "Spotify",
+        "u": "https://open.spotify.com",
+        "pin": 11
+      },
+      {
+        "n": "Discord",
+        "u": "https://discord.com",
+        "pin": 9
+      },
+      {
+        "n": "Telegram",
+        "u": "https://web.telegram.org",
+        "pin": 10
+      },
+      {
+        "n": "Twitch",
+        "u": "https://twitch.tv"
+      },
+      {
+        "n": "Steam",
+        "u": "https://store.steampowered.com"
+      },
+      {
+        "n": "Reddit",
+        "u": "https://reddit.com"
+      },
+      {
+        "n": "Netflix",
+        "u": "https://netflix.com"
+      },
+      {
+        "n": "Pinterest",
+        "u": "https://pinterest.com"
+      }
+    ],
+    "space": 2,
+    "side": 0
+  },
+  {
+    "name": "Google",
+    "icon": "layout-grid",
+    "color": "#8ea8ff",
+    "links": [
+      {
+        "n": "Gmail",
+        "u": "https://mail.google.com",
+        "pin": 6
+      },
+      {
+        "n": {
+          "ru": "Диск",
+          "en": "Drive",
+          "fi": "Drive"
+        },
+        "u": "https://drive.google.com",
+        "pin": 7
+      },
+      {
+        "n": {
+          "ru": "Календарь",
+          "en": "Calendar",
+          "fi": "Kalenteri"
+        },
+        "u": "https://calendar.google.com"
+      },
+      {
+        "n": {
+          "ru": "Документы",
+          "en": "Docs",
+          "fi": "Docs"
+        },
+        "u": "https://docs.google.com"
+      },
+      {
+        "n": {
+          "ru": "Таблицы",
+          "en": "Sheets",
+          "fi": "Sheets"
+        },
+        "u": "https://sheets.google.com"
+      },
+      {
+        "n": "Meet",
+        "u": "https://meet.google.com"
+      },
+      {
+        "n": {
+          "ru": "Переводчик",
+          "en": "Translate",
+          "fi": "Kääntäjä"
+        },
+        "u": "https://translate.google.com"
+      },
+      {
+        "n": {
+          "ru": "Карты",
+          "en": "Maps",
+          "fi": "Maps"
+        },
+        "u": "https://maps.google.com"
+      },
+      {
+        "n": {
+          "ru": "Фото",
+          "en": "Photos",
+          "fi": "Kuvat"
+        },
+        "u": "https://photos.google.com"
+      }
+    ],
+    "space": 2,
+    "side": 1
+  }
+]

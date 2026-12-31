@@ -1,0 +1,107 @@
+@media (min-width: 1800px) {
+  html {
+    --pad: 20px;
+    --h: 38px;
+    --gap: 10px;
+    --space: 20px;
+  }
+  .link {
+    font-size: 14px;
+  }
+}
+@media (max-width: 1100px) {
+  .wrap {
+    width: 95%;
+  }
+  header {
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    gap: 24px;
+  }
+  .pins {
+    gap: 7px;
+  }
+}
+@media (max-width: 860px) {
+  header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 15px 0 7px;
+  }
+  .find {
+    order: 3;
+    width: 100%;
+  }
+  #board {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+  .wrap {
+    width: 93%;
+  }
+  .pins {
+    padding-top: 12px;
+  }
+  .tools {
+    gap: 1px;
+  }
+  .tools .main {
+    margin-left: 5px;
+  }
+}
+@media (max-width: 545px) {
+  html {
+    --pad: 13px;
+    --space: 12px;
+  }
+  .tools .main span,
+  .pins > b,
+  footer span + span {
+    display: none;
+  }
+  .tools .main {
+    width: 35px;
+    height: 35px;
+    padding: 0;
+  }
+  .mark {
+    font-size: 20px;
+    gap: 6px;
+  }
+  .mark img {
+    width: 29px;
+    height: 29px;
+  }
+  .tools .icon {
+    width: 30px;
+  }
+  nav {
+    gap: 1px;
+  }
+  .link {
+    padding: 0 8px;
+  }
+  dialog {
+    padding: 15px;
+  }
+  .categories {
+    flex-wrap: wrap;
+  }
+  .categories button {
+    flex-basis: 45%;
+  }
+  .end button {
+    padding: 0 8px;
+  }
+  .end {
+    gap: 5px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+}

@@ -1,0 +1,177 @@
+header {
+  display: grid;
+  grid-template-columns: 1fr minmax(280px, 38%) 1fr;
+  gap: 16px;
+  padding: 24px 0 14px;
+}
+.small header {
+  padding: 14px 0 8px;
+}
+.mark {
+  gap: 10px;
+  font-size: 23px;
+  font-weight: 700;
+  letter-spacing: -0.9px;
+}
+.mark img {
+  width: 35px;
+  height: 35px;
+}
+.tools {
+  gap: 4px;
+  justify-content: flex-end;
+}
+.tools svg {
+  width: 18px;
+  height: 18px;
+}
+.tools .main {
+  margin-left: 10px;
+  height: 38px;
+  gap: 6px;
+}
+.tools .main svg {
+  stroke-width: 2;
+}
+.add-menu {
+  position: relative;
+}
+.flyout {
+  position: absolute;
+  top: calc(100% + 9px);
+  right: 0;
+  z-index: 6;
+  border: 1px solid var(--edge);
+  padding: 6px;
+  background: var(--popup);
+  box-shadow: var(--shadow);
+  border-radius: 14px;
+  width: 200px;
+  animation: enter 0.14s ease-out;
+}
+.flyout button {
+  border: 0;
+  background: transparent;
+  justify-content: flex-start;
+  gap: 12px;
+  width: 100%;
+  height: 38px;
+}
+.flyout button:hover {
+  background: var(--hover);
+}
+.flyout svg {
+  color: var(--soft);
+}
+hr {
+  border: 0;
+  border-top: 1px solid var(--line);
+  margin: 5px;
+}
+.find {
+  height: 40px;
+  border: 1px solid var(--edge);
+  border-radius: 12px;
+  padding: 0 12px;
+  background: var(--surface);
+  color: var(--soft);
+  gap: 10px;
+}
+.find:focus-within {
+  border-color: var(--blue);
+  box-shadow: 0 0 0 3px var(--wash);
+}
+.find input {
+  flex: 1;
+  background: none;
+  min-width: 0;
+  border: 0;
+  color: var(--ink);
+  outline: none;
+}
+.find input::placeholder {
+  color: var(--muted);
+}
+kbd {
+  padding: 2px 7px;
+  border: 1px solid var(--edge);
+  background: var(--chip);
+  border-radius: 6px;
+  font:
+    12px "Segoe UI",
+    sans-serif;
+}
+nav {
+  gap: 10px;
+  border-bottom: 1px solid var(--line);
+  overflow: auto;
+  scrollbar-width: thin;
+}
+nav > * {
+  flex: none;
+}
+nav button,
+.space {
+  height: 44px;
+  color: var(--soft);
+  font-weight: 550;
+  position: relative;
+}
+nav button {
+  padding: 0 10px;
+}
+nav button:first-child {
+  margin-left: -1px;
+}
+nav .icon {
+  height: 28px;
+  width: 28px;
+  padding: 0;
+}
+.space .icon {
+  margin-left: -6px;
+  color: var(--blue);
+}
+.space .icon svg {
+  width: 14px;
+}
+.space span,
+.brand-picker span,
+.title span,
+.link span,
+.pin span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.space span {
+  max-width: 215px;
+}
+nav button:hover {
+  color: var(--ink);
+  background: none;
+}
+nav .icon:hover {
+  background: var(--hover);
+}
+nav .on,
+.selected button {
+  color: var(--blue);
+}
+nav .on::after,
+.selected::after {
+  content: "";
+  position: absolute;
+  left: 2px;
+  right: 2px;
+  height: 2px;
+  bottom: 0;
+  background: var(--blue);
+  border-radius: 2px;
+}
+nav .on::after {
+  bottom: -1px;
+}
+nav button:focus-visible,
+.pins a:focus-visible {
+  outline-offset: -2px;
+}
