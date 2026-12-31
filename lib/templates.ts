@@ -1,14 +1,16 @@
 import { language, type Language } from "./i18n/index.ts";
-import sample from "./sample.json";
-import { append, blank, makeGroup, makeLink } from "./model";
+import sample from "./sample.json" with { type: "json" };
+import starter from "./starter.json" with { type: "json" };
+import { append, blank, makeGroup, makeLink } from "./model.ts";
 
 function label(name: string | Record<Language, string>) {
   return typeof name === "string" ? name : name[language];
 }
 
-export function template() {
+export function template(set: "starter" | "extended") {
   const library = blank();
-  for (const source of sample) {
+  const groups = set === "starter" ? starter : sample;
+  for (const source of groups) {
     const group = makeGroup(
       label(source.name),
       source.side === 1 ? 1 : 0,

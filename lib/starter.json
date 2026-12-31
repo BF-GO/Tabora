@@ -1,0 +1,85 @@
+[
+  {
+    "name": { "ru": "Рабочий день", "en": "Workday", "fi": "Työpäivä" },
+    "space": 1,
+    "side": 0,
+    "icon": "folder",
+    "color": "#73b7ff",
+    "links": [
+      {
+        "n": "Gmail",
+        "u": "https://mail.google.com",
+        "pin": 0,
+        "caption": true
+      },
+      {
+        "n": {
+          "ru": "Google Диск",
+          "en": "Google Drive",
+          "fi": "Google Drive"
+        },
+        "u": "https://drive.google.com",
+        "pin": 1,
+        "caption": true
+      },
+      {
+        "n": { "ru": "Календарь", "en": "Calendar", "fi": "Kalenteri" },
+        "u": "https://calendar.google.com"
+      }
+    ]
+  },
+  {
+    "name": {
+      "ru": "На каждый день",
+      "en": "Everyday tools",
+      "fi": "Arjen työkalut"
+    },
+    "space": 1,
+    "side": 1,
+    "icon": "globe",
+    "color": "#59cfa6",
+    "links": [
+      {
+        "n": { "ru": "Переводчик", "en": "Translate", "fi": "Kääntäjä" },
+        "u": "https://translate.google.com"
+      },
+      {
+        "n": { "ru": "Карты", "en": "Maps", "fi": "Kartat" },
+        "u": "https://maps.google.com"
+      },
+      {
+        "n": { "ru": "Википедия", "en": "Wikipedia", "fi": "Wikipedia" },
+        "u": "https://www.wikipedia.org"
+      }
+    ]
+  },
+  {
+    "name": { "ru": "Общение", "en": "Messages", "fi": "Viestit" },
+    "space": 2,
+    "side": 0,
+    "icon": "zap",
+    "color": "#b191ff",
+    "links": [
+      {
+        "n": "Telegram",
+        "u": "https://web.telegram.org",
+        "pin": 2,
+        "caption": true
+      },
+      { "n": "WhatsApp", "u": "https://web.whatsapp.com" },
+      { "n": "Discord", "u": "https://discord.com/app" }
+    ]
+  },
+  {
+    "name": { "ru": "Отдых", "en": "Entertainment", "fi": "Viihde" },
+    "space": 2,
+    "side": 1,
+    "icon": "coffee",
+    "color": "#ffa470",
+    "links": [
+      { "n": "YouTube", "u": "https://youtube.com", "pin": 3, "caption": true },
+      { "n": "Spotify", "u": "https://open.spotify.com" },
+      { "n": "Steam", "u": "https://store.steampowered.com" }
+    ]
+  }
+]

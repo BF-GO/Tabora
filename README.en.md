@@ -13,6 +13,10 @@ Tabora opens in Russian the first time you use it. Click the sliders icon in the
 
 Extract the ZIP to a folder you can leave in place, then [install the extension](docs/user-guide.en.md#installation). If you already use Tabora, [update it in the same folder](docs/user-guide.en.md#updating-tabora).
 
+On an empty new tab, you can start with 12 sites. To share the set, download a JSON file with the names in your preferred language.
+
+[English](https://github.com/BF-GO/Tabora/releases/latest/download/tabora-starter-en.json) · [Suomi](https://github.com/BF-GO/Tabora/releases/latest/download/tabora-starter-fi.json) · [Русский](https://github.com/BF-GO/Tabora/releases/latest/download/tabora-starter-ru.json)
+
 [All releases](https://github.com/BF-GO/Tabora/releases) · [Backups](docs/user-guide.en.md#backups) · [Sync](docs/user-guide.en.md#sync)
 
 ## Build the extension
@@ -35,13 +39,13 @@ For a first install in Chrome, open `chrome://extensions`, turn on **Developer m
 | `npm run dev` | Starts WXT in development mode |
 | `npm run build` | Builds the Chrome, Edge and Brave extension in `.output/chrome-mv3` |
 | `npm run firefox` | Builds the [Firefox extension](docs/user-guide.en.md#firefox) in `.output/firefox-mv3` |
-| `npm run package` | Creates ZIP archives in `.output` |
+| `npm run package` | Creates ZIP archives and starter JSON files in `.output` |
 
 ## Publish a release
 
 [GitHub Actions](.github/workflows/build.yml) checks types, runs the unit tests and builds both ZIP files on pushes to `main` and on pull requests. You can download test builds from the [workflow runs](https://github.com/BF-GO/Tabora/actions/workflows/build.yml) for seven days.
 
-Update the version in `package.json` and `package-lock.json`. Once the commit is on `main` and the checks pass, tag that commit as `vX.Y.Z` and push the tag to GitHub. The number after `v` must match the package version. GitHub Actions runs the checks again and publishes both ZIP files on the [releases page](https://github.com/BF-GO/Tabora/releases).
+Update the version in `package.json` and `package-lock.json`. Once the commit is on `main` and the checks pass, tag that commit as `vX.Y.Z` and push the tag to GitHub. The number after `v` must match the package version. GitHub Actions runs the checks again and publishes both ZIP files and the starter sets on the [releases page](https://github.com/BF-GO/Tabora/releases).
 
 ## Where to make changes
 
@@ -52,7 +56,7 @@ Update the version in `package.json` and `package-lock.json`. Once the commit is
 | Edit forms and settings | [Dialogs](entrypoints/newtab/dialogs/) and the [toolbar popup](entrypoints/popup/main.tsx) |
 | Adjust the appearance | [Stylesheets](entrypoints/newtab/styles/), [import order](entrypoints/newtab/style.css) and [background settings](entrypoints/newtab/dialogs/WallpaperFields.tsx) |
 | Update translations | [Interface text](lib/i18n/) and [extension descriptions](public/_locales/) |
-| Update starter groups or site icons | [Starter links](lib/sample.json), [site catalogue](lib/sites.json) and [SVG files](public/sites/) |
+| Update starter groups or site icons | [Starter set](lib/starter.json), [extended set](lib/sample.json), [site catalogue](lib/sites.json) and [SVG files](public/sites/) |
 | Change permissions | [Manifest](wxt.config.ts), [tab and history access](entrypoints/newtab/Permissions.tsx) and [icon sources](entrypoints/newtab/Favicon.tsx) |
 
 ## How Tabora saves a link

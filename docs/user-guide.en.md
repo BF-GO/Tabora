@@ -44,7 +44,9 @@ If you're upgrading from the earlier extension called “Ссылки”, keep i
 
 - To save the page you're viewing, click the Tabora icon in your browser toolbar. Check the name and URL, choose a group and click **Save link**.
 - To copy browser bookmarks, choose **Add** → **Import bookmarks** and grant access. Select the folders you want and click **Add**. Each folder with HTTP or HTTPS links becomes a separate group, including nested folders. Your browser bookmarks stay where they are.
-- To try the collection of 80 starter links, choose **Browse starter groups · 80 links** on an empty page. You can return to it under **Settings** → **Data** → **Starter groups**.
+- On an empty new tab, choose **Starter set · 12 sites** or **Extended set · 80 sites**. Select the groups you want and click **Add**. Both sets are also available under **Settings** → **Data** → **Starter groups**.
+
+The starter set has four groups of three sites each. Gmail, Google Drive, Telegram and YouTube are pinned. To share the set, send the [starter JSON file](https://github.com/BF-GO/Tabora/releases/latest/download/tabora-starter-en.json). It contains only public links. To import it, choose **Add** → **Import JSON**, open the file, select the groups and click **Add**. Importing the same set twice creates duplicates.
 
 ## Search and shortcuts
 

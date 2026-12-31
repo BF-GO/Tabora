@@ -39,7 +39,8 @@ export const fi: Messages = {
   empty: "Täällä ei ole vielä mitään",
   welcome: "Lisää ensimmäiset sivustot",
   getStarted: "Luo ryhmä, tuo kirjanmerkkejä tai valitse valmiita ryhmiä.",
-  browseGroups: "Selaa valmiita ryhmiä · 80 linkkiä",
+  starterSet: "Aloituspaketti · 12 sivustoa",
+  browseGroups: "Laaja valikoima · 80 sivustoa",
   editLinks: "Muokkaa linkkejä",
   finishEditing: "Lopeta muokkaus",
   editHint:

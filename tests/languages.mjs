@@ -38,7 +38,7 @@ try {
     const overflow = await page.evaluate(() =>
       [
         ...document.querySelectorAll(
-          "dialog, .categories, .template, dialog button, .flyout button",
+          "dialog, .categories, .site-sets button, dialog button, .flyout button",
         ),
       ]
         .filter(
@@ -90,6 +90,13 @@ try {
     await page.fill("[name=url]", "ftp://example.com");
     await save();
     assert.match(await page.getByRole("alert").innerText(), /HTTPS/);
+    assert.doesNotMatch(await page.locator("dialog").innerText(), /[а-яё]/iu);
+    await page.keyboard.press("Escape");
+    await page.getByRole("button", { name: /12 (sites|sivustoa)/ }).click();
+    await page
+      .getByText(code === "en" ? "Workday" : "Työpäivä", { exact: false })
+      .waitFor();
+    assert.equal(await page.locator("dialog .scroll label").count(), 4);
     assert.doesNotMatch(await page.locator("dialog").innerText(), /[а-яё]/iu);
     await page.keyboard.press("Escape");
     await page.locator(".template").click();

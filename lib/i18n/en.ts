@@ -39,7 +39,8 @@ export const en: Messages = {
   welcome: "Add your first sites",
   getStarted:
     "Create a group, import bookmarks or choose from the starter groups.",
-  browseGroups: "Browse starter groups · 80 links",
+  starterSet: "Starter set · 12 sites",
+  browseGroups: "Extended set · 80 sites",
   editLinks: "Edit links",
   finishEditing: "Done editing",
   editHint: "Click a link to edit it or drag it to another group.",

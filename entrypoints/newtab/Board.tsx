@@ -13,7 +13,7 @@ import {
 } from "lucide-react";
 import type { Group, Link } from "../../lib/model";
 import { groupLabel } from "../../lib/pins";
-import { template } from "../../lib/templates";
+import { StarterGroups } from "./dialogs/ImportGroups";
 import { icons, IconButton } from "./controls";
 import { SiteIcon } from "./Favicon";
 import { activateOrCreate } from "./OpenTabs";
@@ -75,14 +75,7 @@ function EmptyBoard({
           {storageLabel()}
         </button>
       </div>
-      {!groups.length && (
-        <button
-          className="template"
-          onClick={() => show({ kind: "import", data: template() })}
-        >
-          {t.browseGroups} <ArrowUpRight />
-        </button>
-      )}
+      {!groups.length && <StarterGroups show={show} />}
     </div>
   );
 }

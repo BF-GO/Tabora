@@ -1,6 +1,33 @@
 import { t } from "../../../lib/i18n/index.ts";
 import { visible, type Library } from "../../../lib/model";
 import { groupLabel } from "../../../lib/pins";
+import { template } from "../../../lib/templates";
+import type { Navigation } from "../useNavigation";
+import { Star, LayoutGrid } from "lucide-react";
+
+export function StarterGroups({ show }: { show: Navigation["show"] }) {
+  function choose(set: "starter" | "extended") {
+    show({ kind: "import", data: template(set), keepPreferences: true });
+  }
+  return (
+    <div className="choices site-sets">
+      <button
+        type="button"
+        className="normal"
+        onClick={() => choose("starter")}
+      >
+        <Star /> {t.starterSet}
+      </button>
+      <button
+        type="button"
+        className="template"
+        onClick={() => choose("extended")}
+      >
+        <LayoutGrid /> {t.browseGroups}
+      </button>
+    </div>
+  );
+}
 
 type Props = {
   source: Library;

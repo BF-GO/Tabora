@@ -2,7 +2,8 @@ import { t, language, languages } from "../../../lib/i18n/index.ts";
 import { useState, type ReactNode } from "react";
 import type { Library } from "../../../lib/model";
 import { backup } from "../../../lib/store";
-import { template } from "../../../lib/templates";
+import type { Navigation } from "../useNavigation";
+import { StarterGroups } from "./ImportGroups";
 import { Quota } from "../Sync";
 import type { SyncStatus } from "../useLibrary";
 import { download } from "../io";
@@ -23,7 +24,7 @@ type Props = {
   wallpaper: ReactNode;
   imports: ReactNode;
   permissions: Permissions;
-  preview: (data: Library) => void;
+  show: Navigation["show"];
   reportError: (reason: unknown) => void;
 };
 
@@ -33,7 +34,7 @@ export function Settings({
   wallpaper,
   imports,
   permissions,
-  preview,
+  show,
   reportError,
 }: Props) {
   const [category, setCategory] =
@@ -137,9 +138,8 @@ export function Settings({
         >
           {t.previous}
         </button>
-        <button type="button" onClick={() => preview(template())}>
-          {t.starterGroups}
-        </button>
+        <h3>{t.starterGroups}</h3>
+        <StarterGroups show={show} />
       </div>
     </>
   );

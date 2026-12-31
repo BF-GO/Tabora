@@ -19,7 +19,7 @@ export type Dialog =
   | { kind: "group"; group?: Group }
   | { kind: "link"; group?: Group; link?: Link }
   | { kind: "space"; id?: SpaceId }
-  | { kind: "import"; data: Library }
+  | { kind: "import"; data: Library; keepPreferences?: boolean }
   | { kind: "sync" }
   | { kind: "prefs" }
   | { kind: "pin" };
@@ -98,7 +98,12 @@ function saveLink(
   group.fold = false;
 }
 
-function importGroups(library: Library, source: Library, chosen: string[]) {
+function importGroups(
+  library: Library,
+  dialog: Extract<Dialog, { kind: "import" }>,
+  chosen: string[],
+) {
+  const source = dialog.data;
   const groups = visible(source.groups);
   const selected = groups.filter((group) => chosen.includes(group.id));
   const wanted = new Set(selected.map((group) => group.space));
@@ -106,7 +111,12 @@ function importGroups(library: Library, source: Library, chosen: string[]) {
     selected.length === groups.length
       ? source.sections
       : source.sections?.filter((section) => wanted.has(section.id));
-  importCopy(library, { ...source, sections, groups: selected });
+  importCopy(library, {
+    ...source,
+    sections,
+    groups: selected,
+    prefs: dialog.keepPreferences ? library.prefs : source.prefs,
+  });
 }
 
 function settings(fields: FormData) {
@@ -188,7 +198,7 @@ export function prepareEdit(
       return {
         select: 0,
         saveBackup: true,
-        apply: (library) => importGroups(library, dialog.data, chosen),
+        apply: (library) => importGroups(library, dialog, chosen),
       };
   }
 }

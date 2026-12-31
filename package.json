@@ -1,6 +1,6 @@
 {
   "name": "links-dashboard",
-  "version": "0.3.5",
+  "version": "0.3.6",
   "private": true,
   "type": "module",
   "scripts": {
@@ -9,7 +9,7 @@
     "build": "wxt build",
     "firefox": "wxt build -b firefox",
     "postinstall": "wxt prepare",
-    "package": "wxt zip && wxt zip -b firefox",
+    "package": "wxt zip && wxt zip -b firefox && node scripts/export-starter.mjs",
     "test": "node --experimental-strip-types --test tests/*.test.mjs",
     "e2e": "node tests/browser.mjs",
     "profiles": "node tests/profiles.mjs"

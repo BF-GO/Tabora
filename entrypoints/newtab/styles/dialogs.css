@@ -262,10 +262,16 @@ dialog input[type="color"] {
   padding: 0 15px;
   height: 39px;
 }
-.template {
-  white-space: normal;
-  height: auto;
-  min-height: 36px;
+.welcome .site-sets {
   margin-top: 18px;
+}
+.site-sets > button {
+  white-space: normal;
+  min-width: 0;
+  min-height: 36px;
+  height: auto;
+  flex-basis: 100%;
+}
+.template {
   color: var(--blue);
 }

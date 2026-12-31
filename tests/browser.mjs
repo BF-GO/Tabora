@@ -47,6 +47,10 @@ try {
     p.getByRole("button", { name: label, exact: true }).first().click();
   const save = () => p.locator("dialog .main").click();
   await p.locator(".welcome").waitFor();
+  await click("Стартовый набор · 12 сайтов");
+  assert.equal(await p.locator("dialog .scroll input:checked").count(), 4);
+  await p.keyboard.press("Escape");
+  await p.locator(".welcome").waitFor();
   await p.locator(".template").click();
   await save();
   await p.locator(".link").first().waitFor();
@@ -301,6 +305,14 @@ try {
   await p.reload();
   await p.locator(chatPin).waitFor();
   assert.equal(await p.locator(chatPin).count(), 1);
+  await click("Настройки");
+  await click("Данные");
+  await click("Стартовый набор · 12 сайтов");
+  await click("Снять выделение");
+  await p.getByLabel("Общение · 3").check();
+  await save();
+  await p.locator('.link[href="https://web.whatsapp.com/"]').waitFor();
+  await p.locator('.link[href="https://example.org/"]').waitFor();
   assert.deepEqual(errors, []);
   console.log("Browser smoke tests passed");
 } finally {

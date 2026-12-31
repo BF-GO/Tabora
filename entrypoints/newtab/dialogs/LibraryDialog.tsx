@@ -157,7 +157,7 @@ export function LibraryDialog({
             status={status}
             permissions={permissions}
             imports={imports}
-            preview={(data) => show({ kind: "import", data })}
+            show={show}
             reportError={reportError}
           />
         );
