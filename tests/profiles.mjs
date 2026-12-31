@@ -53,7 +53,7 @@ async function relay(from, to) {
   await to.evaluate((data) => chrome.storage.sync.set(data), copy);
 }
 async function importData(p, data) {
-  await p.locator('[title="Настроить вид"]').click();
+  await p.locator('[title="Настройки"]').click();
   await p.locator('input[type=file][accept*=".json"]').setInputFiles({
     name: "links.json",
     mimeType: "application/json",

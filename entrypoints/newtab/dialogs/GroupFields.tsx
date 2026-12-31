@@ -93,7 +93,10 @@ export function GroupFields({
           className="normal"
           onClick={() => {
             const links = linksByGroup.get(group.id) || [];
-            if (links.length < 10 || confirm(t.confirmTabs(links.length))) {
+            if (
+              links.length < 10 ||
+              confirm(t.confirmOpenLinks(links.length))
+            ) {
               void openGroup(
                 links.map((link) => link.u),
                 tabsEnabled,

@@ -33,18 +33,17 @@ export const fi: Messages = {
   sections: "Osiot",
   search: "Haku",
   searchAll: "Hae kaikista linkeistä",
-  searchHint: "Hae nimellä tai osoitteella",
+  searchHint: "Hae nimellä, osoitteella tai ryhmän nimellä",
   noResults: "Linkkejä ei löytynyt",
   searchGoogle: "Hae Googlesta",
   empty: "Täällä ei ole vielä mitään",
-  welcome: "Suosikkisivustosi yhdessä paikassa",
+  welcome: "Lisää ensimmäiset sivustot",
   getStarted: "Luo ryhmä, tuo kirjanmerkkejä tai valitse valmiita ryhmiä.",
   browseGroups: "Selaa valmiita ryhmiä · 80 linkkiä",
   editLinks: "Muokkaa linkkejä",
   finishEditing: "Lopeta muokkaus",
   editHint:
-    "Muokkaa linkkiä napsauttamalla tai siirrä se vetämällä toiseen ryhmään",
-  exitHint: "Muokkaa napsauttamalla linkkiä · Lopeta painamalla Esc",
+    "Voit muokata linkkiä napsauttamalla sitä tai siirtää sen toiseen ryhmään vetämällä.",
   shortcut: "+ napsautus avaa linkin muokattavaksi",
 
   newGroup: "Uusi ryhmä",
@@ -57,7 +56,7 @@ export const fi: Messages = {
   column: "Sarake",
   left: "Vasen",
   right: "Oikea",
-  color: "Ryhmän väri",
+  color: "Ryhmäkuvakkeen väri",
   listView: "Näytä luettelona",
   asButtons: "Näytä painikkeina",
   asList: "Näytä luettelona",
@@ -72,7 +71,6 @@ export const fi: Messages = {
   moveAndDelete: "Siirrä ryhmät ja poista osio",
 
   settings: "Asetukset",
-  customize: "Asetukset",
   background: "Tausta",
   presets: "Taustat",
   solid: "Yksivärinen",
@@ -82,9 +80,9 @@ export const fi: Messages = {
   forest: "Metsä",
   lavender: "Laventeli",
   graphite: "Grafiitti",
-  usePhoto: "Käytä tallennettua kuvaa",
-  randomPage: "Satunnainen sivun väri",
-  randomPanel: "Satunnainen ryhmien väri",
+  usePhoto: "Palauta kuva",
+  randomPage: "Arvo sivun väri",
+  randomPanel: "Arvo ryhmien taustaväri",
   pageColor: "Sivun väri",
   panelColor: "Ryhmien taustaväri",
   choosePhoto: "Valitse kuva",
@@ -92,11 +90,11 @@ export const fi: Messages = {
   removePhoto: "Poista kuva",
   preparingPhoto: "Kuvaa käsitellään…",
   photoHint:
-    "JPEG, PNG tai WebP, enintään 20 Mt. Optimoitu kuva tallennetaan vain tähän profiiliin.",
+    "JPEG, PNG tai WebP, enintään 20 Mt. Tabora tallentaa pakatun kopion vain tähän profiiliin.",
   dim: "Tummennus",
   transparency: "Ryhmien läpinäkyvyys",
   resetBackground: "Palauta oletustausta",
-  photoTooLarge: "Valitse enintään 20 Mt:n kuva.",
+  photoTooLarge: "Kuvan koko saa olla enintään 20 Mt.",
   wallpaperSaveFailed:
     "Taustan tallennus epäonnistui. Tarkista vapaan tilan määrä.",
 
@@ -111,13 +109,13 @@ export const fi: Messages = {
   light: "Vaalea teema",
   openNewTab: "Avaa linkit uudessa välilehdessä",
   newTabHint:
-    "Ctrl- tai ⌘-napsautus ja hiiren keskipainike avaavat linkin aina uuteen välilehteen.",
+    "Avaa linkki uuteen välilehteen hiiren keskipainikkeella tai napsauta linkkiä pitäen Ctrl-näppäintä (Macissa ⌘) painettuna.",
   reuseTabs: "Siirry avoimeen välilehteen",
   tabsHint:
-    "Vihreä piste kertoo, että sivu on jo auki. Napsauta linkkiä siirtyäksesi sivulle, vaikka se olisi toisessa ikkunassa. Asetus tulee voimaan heti. Välilehtien osoitteet tarkistetaan tällä laitteella.",
+    "Vihreä piste kertoo, että sivu on jo auki. Napsauttamalla linkkiä pääset sivulle, vaikka se olisi toisessa ikkunassa. Tabora tarkistaa osoitteet tällä laitteella. Asetus tulee voimaan heti.",
   lastVisit: "Viimeisin käynti",
   historyHint:
-    "Näet viimeisimmän käynnin ajankohdan viemällä osoittimen linkin päälle. Selain pyytää pääsyä selaushistoriaan. Vain kyseinen osoite tarkistetaan. Asetus tulee heti voimaan tässä profiilissa.",
+    "Näet viime käyntisi, kun viet osoittimen linkin päälle tai siirryt linkkiin näppäimistöllä. Selain pyytää pääsyä selaushistoriaan. Tabora tarkistaa vain kyseisen osoitteen. Asetus tulee voimaan heti.",
   noVisits: "Ei käyntejä selaushistoriassa",
   historyUnavailable: "Selaushistoria ei ole käytettävissä",
   alreadyOpen: "Jo auki",
@@ -135,15 +133,15 @@ export const fi: Messages = {
   browserIcons: "Selaimen kuvakkeet",
   siteIcons: "Sivustojen kuvakkeet",
   browserIconHint:
-    "Jos logo puuttuu, etsi kuvake tämän laitteen selaushistoriasta.",
+    "Jos kuvaketta ei löydy valikoimasta, Tabora etsii sitä selaimen tallentamista kuvakkeista.",
   siteIconHint:
-    "Jos kuvaketta ei löydy, hae sivuston /favicon.ico HTTPS-yhteydellä. Evästeitä tai sivun osoitetta ei lähetetä. Selain pyytää pääsyä kaikille HTTPS-sivustoille. Kuvakkeet tallennetaan vain tämän profiilin välimuistiin.",
+    "Jos kuvaketta ei löydy, Tabora hakee sivuston /favicon.ico-tiedoston HTTPS-yhteydellä. Evästeitä tai sivun osoitetta ei lähetetä. Selain pyytää pääsyä kaikille HTTPS-sivustoille. Kuvakkeet tallentuvat vain tämän profiilin välimuistiin.",
   customIcon: "Oma kuvake",
   replaceFile: "Vaihda tiedosto",
   uploadIcon: "Valitse kuvake",
   reset: "Palauta",
   uploadHint:
-    "PNG, JPEG tai WebP, enintään 2 Mt. Kuvake vaihtuu heti tässä profiilissa. Valitse Palauta, jos haluat käyttää taas valikoiman kuvaketta.",
+    "PNG, JPEG tai WebP, enintään 2 Mt. Kuvake vaihtuu heti vain tässä profiilissa. Saat aiemman kuvakkeen takaisin valitsemalla Palauta.",
 
   backupHeading: "Tuonti ja varmuuskopiot",
   fromBookmarks: "Tuo kirjanmerkit",
@@ -153,7 +151,7 @@ export const fi: Messages = {
   starterGroups: "Valmiit ryhmät",
   chooseGroups: "Valitse ryhmät",
   importHint:
-    "Valitut ryhmät lisätään nykyisten rinnalle. Alkuperäiset ryhmät säilyvät ennallaan.",
+    "Tabora lisää valituista ryhmistä kopiot. Jos tuot samat ryhmät uudelleen, ne näkyvät kahdesti.",
   clearSelection: "Poista valinnat",
   selectAll: "Valitse kaikki",
   bookmarks: "Kirjanmerkit",
@@ -174,10 +172,10 @@ export const fi: Messages = {
     "Muutokset jäävät tälle laitteelle. Poista tarpeettomia linkkejä tai lyhennä pitkiä osoitteita.",
   lowSpace: "Tila on vähissä. Lataa varmuuskopio JSON-muodossa.",
   syncContents:
-    "Linkit, ryhmät ja ulkoasuasetukset tallennetaan tälle laitteelle ja selaimen synkronointitilaan. Kuvakkeet jäävät tälle laitteelle.",
+    "Tabora synkronoi osiot, ryhmät, linkit, teeman ja valikoimasta valitsemasi kuvakkeet. Kieli, tausta ja itse lisäämäsi kuvakkeet tallentuvat vain tähän profiiliin.",
   syncSetup:
-    "Kirjaudu samaan selaimeen samalla tilillä kaikilla tietokoneilla. Ota sitten laajennusten synkronointi käyttöön. Selain huolehtii muutosten siirrosta.",
-  lastChecked: "Tarkistettu tässä profiilissa",
+    "Käytä kaikilla tietokoneilla samaa selainta ja samaa tiliä. Ota laajennusten synkronointi käyttöön selaimen asetuksissa. Selain huolehtii muutosten siirrosta.",
+  lastChecked: "Tarkistettu viimeksi",
   kb: "kt",
 
   missingGroup: "Ryhmää ei enää ole.",
@@ -230,7 +228,8 @@ export const fi: Messages = {
     `Poistetaanko ryhmä ”${name}” ja kaikki sen linkit?`,
   confirmMove: (to: string, from: string) =>
     `Siirretäänkö ryhmät osioon ”${to}” ja poistetaanko osio ”${from}”?`,
-  confirmTabs: (count: number) => `Avataanko ${count} välilehteä?`,
+  confirmOpenLinks: (count: number) => `Avataanko kaikki ${count} linkkiä?`,
+  storageLimit: (size: string) => `Enintään ${size}`,
   visited: (day: string, time: string) => `${day} klo ${time}`,
   requiredSpace: (size: string) => `Kirjasto tarvitsee tilaa ${size}.`,
   counts: (groups: number, links: number) =>

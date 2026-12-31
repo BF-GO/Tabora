@@ -255,6 +255,9 @@ footer {
   gap: 12px;
   flex-wrap: wrap;
 }
+footer kbd + kbd {
+  margin-inline-start: 12px;
+}
 .empty {
   padding: 44px 0;
   text-align: center;

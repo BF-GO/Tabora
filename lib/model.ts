@@ -327,7 +327,7 @@ export function importCopy(target: Library, source: Library) {
     spaces(target).map((section) => [section.name.toLowerCase(), section.id]),
   );
   if (isEmpty) target.prefs = { ...source.prefs };
-  // В непустой библиотеке сопоставляем разделы по названию, чтобы сохранить местные названия.
+  // В непустой библиотеке ищем одноимённый раздел, чтобы не создать дубликат.
   for (const section of activeSections(source)) {
     if (!isEmpty && !usedSections.has(section.id)) continue;
     const key = section.name.toLowerCase();

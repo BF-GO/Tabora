@@ -64,7 +64,7 @@ try {
     });
   await link.hover();
   await tip.waitFor();
-  assert.match(await tip.innerText(), /нет посещений/);
+  assert.match(await tip.innerText(), /В истории нет этой страницы/);
   await p.keyboard.press("Escape");
   await tip.waitFor({ state: "hidden" });
   for (let i = 0; i < 8; i++) {

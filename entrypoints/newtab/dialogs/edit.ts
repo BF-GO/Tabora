@@ -26,7 +26,6 @@ export type Dialog =
 
 type Edit = {
   apply: (library: Library) => void;
-  // После сохранения показываем раздел, в который попала запись.
   select?: SpaceId | 0;
   saveBackup?: boolean;
 };
@@ -120,7 +119,7 @@ function settings(fields: FormData) {
   };
 }
 
-// Смена языка относится только к профилю и не требует записи в Sync.
+// Изменение языка или фона не должно обновлять общие настройки на других устройствах.
 export function preferencesChanged(fields: FormData, prefs: Library["prefs"]) {
   const next = settings(fields);
   return (
@@ -132,7 +131,7 @@ export function preferencesChanged(fields: FormData, prefs: Library["prefs"]) {
   );
 }
 
-// Пока форма открыта, другая вкладка может изменить библиотеку. Ищем запись заново при сохранении.
+// При сохранении ищем запись по ID. В другой вкладке её уже могли изменить.
 export function prepareEdit(
   dialog: Exclude<Dialog, { kind: "sync" }>,
   fields: FormData,

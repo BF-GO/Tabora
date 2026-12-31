@@ -12,7 +12,8 @@ export async function read(): Promise<Library> {
   const data = await (await db).get("library", "data");
   return data ?? blank();
 }
-// Оформление новой вкладки хранится отдельно от данных для Sync и экспорта.
+
+// Фон и фото остаются в профиле. В синхронизацию и JSON попадает только библиотека.
 export async function readWallpaper(): Promise<Wallpaper | undefined> {
   return (await db).get("library", "wallpaper");
 }

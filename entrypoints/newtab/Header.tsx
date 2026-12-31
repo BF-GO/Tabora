@@ -108,7 +108,7 @@ export function Header({
           >
             {editing ? <Check /> : <Pencil />}
           </IconButton>
-          <IconButton title={t.customize} click={() => show({ kind: "prefs" })}>
+          <IconButton title={t.settings} click={() => show({ kind: "prefs" })}>
             <Settings2 />
           </IconButton>
           <div

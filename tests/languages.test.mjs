@@ -4,6 +4,12 @@ import { language, setLanguage, t, syncErrorText } from "../lib/i18n/index.ts";
 import { blank, setSpaceName, spaces, uid } from "../lib/model.ts";
 import { preferencesChanged } from "../entrypoints/newtab/dialogs/edit.ts";
 
+test("Russian footer counts use the correct noun forms", () => {
+  assert.equal(t.counts(1, 2), "1 группа · 2 ссылки");
+  assert.equal(t.counts(3, 11), "3 группы · 11 ссылок");
+  assert.equal(t.counts(12, 21), "12 групп · 21 ссылка");
+});
+
 test("default section names follow the language, custom names do not", () => {
   const library = blank();
   setSpaceName(library, 1, "Мои проекты");

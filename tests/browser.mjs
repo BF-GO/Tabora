@@ -114,13 +114,13 @@ try {
   await click("Удалить");
   await click("Отменить");
   await p.waitForSelector('.link[href="https://example.org/"]');
-  await p.locator('[title="Настроить вид"]').click();
+  await p.locator('[title="Настройки"]').click();
   await p.check("[name=small]");
   await save();
   await p.waitForSelector("body.small");
   await p.locator(".local").click();
   await p.locator("dialog progress").waitFor();
-  await click("Проверить Sync");
+  await click("Проверить синхронизацию");
   await p.waitForFunction(() => document.querySelector("progress")?.value > 0);
   await p.keyboard.press("Escape");
   await p
@@ -137,7 +137,7 @@ try {
     390,
   );
   await p.setViewportSize({ width: 1440, height: 800 });
-  await p.locator('[title="Настроить вид"]').click();
+  await p.locator('[title="Настройки"]').click();
   await click("Данные");
   const event = p.waitForEvent("download");
   await click("Скачать JSON");
@@ -206,7 +206,7 @@ try {
   await p.locator(".space.selected").getByText("Работа").waitFor();
   await p.getByText("Студия", { exact: true }).waitFor();
   await click("Все сайты");
-  await click("Настроить вид");
+  await click("Настройки");
   await p.check("input[name=light]");
   await save();
   await p.waitForSelector("body.day");
@@ -239,7 +239,7 @@ try {
     await p.goto(board);
     await p.locator(chat).waitFor();
   }
-  await click("Настроить вид");
+  await click("Настройки");
   await click("Ссылки");
   await p.check("[name=newTab]");
   await save();

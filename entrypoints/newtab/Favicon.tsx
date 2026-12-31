@@ -99,7 +99,6 @@ export function FaviconSetting() {
   );
 }
 
-// Событие storage приходит только в соседние вкладки. На текущей обновляем все копии значка сами.
 function subscribeUploads(notify: () => void) {
   window.addEventListener("storage", notify);
   return () => window.removeEventListener("storage", notify);
@@ -126,6 +125,7 @@ export function IconUpload({ id }: { id: string }) {
       if (file)
         localStorage.setItem(uploadKey(id), await thumbnail(file, true));
       else localStorage.removeItem(uploadKey(id));
+      // Браузер отправляет событие storage только другим вкладкам.
       window.dispatchEvent(new StorageEvent("storage", { key: uploadKey(id) }));
     } catch (e) {
       fail(

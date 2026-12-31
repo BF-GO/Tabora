@@ -32,18 +32,17 @@ export const en: Messages = {
   sections: "Sections",
   search: "Search",
   searchAll: "Search all sites",
-  searchHint: "Search by name or URL",
+  searchHint: "Search by name, URL or group",
   noResults: "No links found",
   searchGoogle: "Search Google",
   empty: "Nothing here yet",
-  welcome: "Your favourite sites in one place",
+  welcome: "Add your first sites",
   getStarted:
-    "Create a group, import bookmarks or pick a few ready-made groups.",
+    "Create a group, import bookmarks or choose from the starter groups.",
   browseGroups: "Browse starter groups · 80 links",
   editLinks: "Edit links",
   finishEditing: "Done editing",
-  editHint: "Click a link to edit it or drag it to another group",
-  exitHint: "Click a link to edit · Esc to finish",
+  editHint: "Click a link to edit it or drag it to another group.",
   shortcut: "+ click a link to edit",
 
   newGroup: "New group",
@@ -56,7 +55,7 @@ export const en: Messages = {
   column: "Column",
   left: "Left",
   right: "Right",
-  color: "Group colour",
+  color: "Group icon colour",
   listView: "Show as a list",
   asButtons: "Switch to buttons",
   asList: "Switch to list",
@@ -71,7 +70,6 @@ export const en: Messages = {
   moveAndDelete: "Move groups and delete section",
 
   settings: "Settings",
-  customize: "Settings",
   background: "Background",
   presets: "Backgrounds",
   solid: "Solid colour",
@@ -83,15 +81,15 @@ export const en: Messages = {
   graphite: "Graphite",
   usePhoto: "Use saved photo",
   randomPage: "Random page colour",
-  randomPanel: "Random group colour",
+  randomPanel: "Random group background colour",
   pageColor: "Page colour",
-  panelColor: "Group colour",
+  panelColor: "Group background",
   choosePhoto: "Choose photo",
   replacePhoto: "Change photo",
   removePhoto: "Remove photo",
   preparingPhoto: "Preparing photo…",
   photoHint:
-    "JPEG, PNG or WebP up to 20 MB. The optimised copy stays in this profile.",
+    "JPEG, PNG or WebP up to 20 MB. Tabora saves a compressed copy in this profile only.",
   dim: "Dimming",
   transparency: "Group transparency",
   resetBackground: "Reset background",
@@ -113,10 +111,10 @@ export const en: Messages = {
     "Ctrl-click, ⌘-click or middle-click to open a link in a new tab.",
   reuseTabs: "Switch to open tabs",
   tabsHint:
-    "A green dot means the page is already open. Click to switch to it, even in another window. Tab access takes effect immediately. URLs are checked on this device.",
+    "A green dot marks an open page. Click the link to switch to it, even in another window. Tabora checks URLs on this device. This setting takes effect immediately.",
   lastVisit: "Last visit",
   historyHint:
-    "Hover over a link to see when you last visited it. Your browser will ask for access to your history. Only the link you hover over is checked. This takes effect immediately in this profile.",
+    "Hover over a link or focus it with the keyboard to see your last visit. Your browser will ask for history access. Tabora checks only that URL. This setting takes effect immediately.",
   noVisits: "No visits in your history",
   historyUnavailable: "History unavailable",
   alreadyOpen: "Already open",
@@ -134,15 +132,15 @@ export const en: Messages = {
   browserIcons: "Browser icons",
   siteIcons: "Icons from websites",
   browserIconHint:
-    "If a logo is missing, look for an icon in your browser’s history on this device.",
+    "If the catalogue has no logo, Tabora looks for an icon saved by this browser.",
   siteIconHint:
-    "If no icon is found, fetch /favicon.ico from the site over HTTPS without sending cookies or the page URL. Your browser will ask for access to all HTTPS sites. Icons are cached only in this profile.",
+    "If no icon is available, Tabora requests /favicon.ico from the site over HTTPS without sending cookies or the page URL. Your browser will ask for access to all HTTPS sites. Icons are cached only in this profile.",
   customIcon: "Custom icon",
   replaceFile: "Replace file",
   uploadIcon: "Upload icon",
   reset: "Reset",
   uploadHint:
-    "PNG, JPEG or WebP, up to 2 MB. The icon changes immediately in this profile. Reset it to use the catalogue icon again.",
+    "PNG, JPEG or WebP up to 2 MB. The icon changes immediately in this profile only. Select Reset to restore the previous icon.",
 
   backupHeading: "Import and backups",
   fromBookmarks: "Import bookmarks",
@@ -152,7 +150,7 @@ export const en: Messages = {
   starterGroups: "Starter groups",
   chooseGroups: "Choose groups",
   importHint:
-    "The selected groups will be added alongside your existing groups. The originals won’t change.",
+    "Tabora adds copies of the selected groups. Importing the same groups again creates duplicates.",
   clearSelection: "Deselect all",
   selectAll: "Select all",
   bookmarks: "Bookmarks",
@@ -172,10 +170,10 @@ export const en: Messages = {
     "Changes stay on this device. Remove unused links or shorten long URLs.",
   lowSpace: "Storage is nearly full. Download a JSON backup.",
   syncContents:
-    "Links, groups and appearance settings are saved on this device and in your browser’s sync storage. Icons stay on this device.",
+    "Tabora syncs sections, groups, links, the theme and icons selected from the catalogue. Your language, background and uploaded icons stay in this profile.",
   syncSetup:
     "Use the same browser and account on each computer and turn on extension sync. Your browser decides when to send updates.",
-  lastChecked: "Last checked in this profile",
+  lastChecked: "Last checked",
   kb: "KB",
 
   missingGroup: "This group no longer exists.",
@@ -184,7 +182,7 @@ export const en: Messages = {
   chooseGroup: "Choose a group.",
   chooseSection: "Choose a section.",
   invalidAddress: "Enter an HTTP or HTTPS URL without a username or password.",
-  invalidName: "Enter a section name of up to 100 characters.",
+  invalidName: "Use up to 100 characters for the section name.",
   invalidSection: "Invalid section.",
   duplicateSection: "A section with this name already exists.",
   cannotDelete: "This section can’t be deleted.",
@@ -201,7 +199,7 @@ export const en: Messages = {
   unchanged: "Permissions haven’t changed.",
   revokeFailed: "Couldn’t remove access.",
   datesHidden: "Access denied. Visit dates are hidden.",
-  historyDenied: "Your browser blocked the change to history access.",
+  historyDenied: "Couldn’t change access to your browsing history.",
   tabsDenied: "Couldn’t change access to tabs.",
   iconSaveFailed:
     "Couldn’t save the icon. Check the file and available storage.",
@@ -226,7 +224,8 @@ export const en: Messages = {
   deleteGroup: (name: string) => `Delete “${name}” and all its links?`,
   confirmMove: (to: string, from: string) =>
     `Move the groups to “${to}” and delete “${from}”?`,
-  confirmTabs: (count: number) => `Open ${count} tabs?`,
+  confirmOpenLinks: (count: number) => `Open all ${count} links?`,
+  storageLimit: (size: string) => `${size} limit`,
   visited: (day: string, time: string) => `${day} at ${time}`,
   requiredSpace: (size: string) => `Your library needs ${size}.`,
   counts: (groups: number, links: number) =>

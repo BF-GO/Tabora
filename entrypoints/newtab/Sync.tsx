@@ -66,7 +66,9 @@ export function Quota({ status }: { status: SyncStatus }) {
       <div className="row">
         <strong>{storageLabel()}</strong>
         <span>
-          {info?.used === undefined ? "—" : kb(info.used)} / {kb(LIMIT)}
+          {info?.used === undefined
+            ? t.storageLimit(kb(LIMIT))
+            : `${kb(info.used)} / ${kb(LIMIT)}`}
         </span>
       </div>
       <progress max={LIMIT} value={info?.used ?? 0} aria-label={t.spaceUsed} />

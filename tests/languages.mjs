@@ -117,8 +117,23 @@ try {
       });
     });
   const before = await library();
+  await page.setViewportSize({ width: 1100, height: 720 });
+  for (const [code, edit] of [
+    ["fi", "Muokkaa linkkejä"],
+    ["en", "Edit links"],
+    ["ru", "Редактировать ссылки"],
+  ]) {
+    if (code !== "fi") await switchTo(code);
+    const footer = page.locator("footer");
+    assert.deepEqual(await footer.locator("kbd").allTextContents(), [
+      "/",
+      "Alt",
+    ]);
+    await page.getByRole("button", { name: edit, exact: true }).click();
+    assert.equal(await footer.locator("kbd").innerText(), "Esc");
+    await page.keyboard.press("Escape");
+  }
   assert.equal(before.links.length, 80);
-  await switchTo("ru");
   assert.deepEqual(await library(), before);
   await page.getByText("Работа", { exact: true }).waitFor();
   await page.getByText("Projektit", { exact: true }).waitFor();

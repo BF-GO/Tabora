@@ -44,7 +44,7 @@ export async function readIcon(response: Response) {
   return new Blob(chunks);
 }
 
-// Проверяем содержимое даже при верном MIME-типе. В кэш попадает только уменьшенный PNG.
+// MIME-тип может быть неверным. Проверяем сигнатуру файла и сохраняем миниатюру в PNG.
 export async function thumbnail(blob: Blob, upload = false) {
   if (blob.size > 2 * 1024 * 1024) throw Error(t.largeFile);
   const head = String.fromCharCode(

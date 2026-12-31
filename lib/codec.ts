@@ -19,8 +19,7 @@ function byId(a: { id: string | number }, b: { id: string | number }) {
   return a.id === b.id ? 0 : String(a.id) < String(b.id) ? -1 : 1;
 }
 
-// В Sync вместо повторяющихся ID храним номера групп и устройств.
-// Для удалённой ссылки достаточно ID, ревизии и устройства, чтобы при обмене она не появилась снова.
+// Номера групп и устройств занимают меньше места в storage.sync, чем повторяющиеся ID.
 export function compact(library: Library) {
   const groups = [...library.groups].sort(byId);
   const groupIndices = new Map(groups.map((group, index) => [group.id, index]));
@@ -56,6 +55,7 @@ export function compact(library: Library) {
   let needsVersion3 = !!settings.newTab || !!library.sections?.length;
   const links = [...library.links].sort(byId).map((link) => {
     const base = [link.id, link.rev, deviceIndex(link.device)];
+    // По ID и версии другие устройства узнают об удалении без передачи адреса.
     if (link.deleted) return base;
     const row = [
       ...base,
@@ -72,8 +72,7 @@ export function compact(library: Library) {
     }
     return row;
   });
-  // Версия 2 остаётся побайтно совместимой со старыми профилями.
-  // Версия 3 нужна, чтобы старый клиент не затёр неизвестные ему поля.
+  // Старые версии Tabora читают только формат 2. Формат 3 защищает новые поля от перезаписи.
   if (!needsVersion3)
     return JSON.stringify([2, [...devices.keys()], prefs, groupRows, links]);
   const sections = [...(library.sections ?? [])]

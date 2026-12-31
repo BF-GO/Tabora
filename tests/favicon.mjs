@@ -79,7 +79,7 @@ try {
   await save();
   await link.locator(".letter").waitFor();
   await pin.locator(".letter").waitFor();
-  await page.getByTitle("Настроить вид").click();
+  await page.getByTitle("Настройки").click();
   await page.getByRole("button", { name: "Значки", exact: true }).click();
   const toggle = (label) =>
     page
@@ -110,14 +110,15 @@ try {
   await link.click({ button: "right" });
   const upload = page.locator(".icon-upload");
   await upload.locator("input").setInputFiles(resolve(dir, "icons/16.png"));
-  await upload.getByText("Сбросить").waitFor();
+  const reset = upload.getByRole("button", { name: "Сбросить", exact: true });
+  await reset.waitFor();
   const local = await image.getAttribute("src");
   assert.match(local, /^data:image\/png/);
   assert.notEqual(local, online);
   await page.reload();
   assert.equal(await pin.locator("img").getAttribute("src"), local);
   await link.click({ button: "right" });
-  await upload.getByText("Сбросить").click();
+  await reset.click();
   await page.keyboard.press("Escape");
   assert.equal(await image.getAttribute("src"), online);
   assert.equal((await requests()).length, 1);

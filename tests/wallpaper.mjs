@@ -27,7 +27,7 @@ try {
   await page.goto(url);
   await other.goto(url);
   const open = async () => {
-    await page.getByTitle("Настроить вид").click();
+    await page.getByTitle("Настройки").click();
     await page.getByRole("button", { name: "Фон", exact: true }).click();
   };
   const save = async () => {
@@ -124,7 +124,7 @@ try {
   assert.equal(await preset("solid").getAttribute("aria-pressed"), "true");
   await page.keyboard.press("Escape");
   await page.waitForFunction(() => document.body.dataset.preset === "graphite");
-  await page.getByTitle("Настроить вид").click();
+  await page.getByTitle("Настройки").click();
   await page.check("[name=light]");
   await save();
   await page.locator("body.day").waitFor();
@@ -142,7 +142,7 @@ try {
   await css(other, "--wallpaper-color", hex.toLowerCase());
   await page.reload();
   await css(page, "--wallpaper-color", hex.toLowerCase());
-  await page.getByTitle("Настроить вид").click();
+  await page.getByTitle("Настройки").click();
   await page.uncheck("[name=light]");
   await save();
   await open();
@@ -183,7 +183,6 @@ try {
   });
   await page.locator(".wallpaper [role=alert]").waitFor();
 
-  // Генерируем большой тестовый снимок в памяти, без доступа к файлам пользователя.
   const sourceBytes = await file.evaluate(async (input) => {
     const canvas = document.createElement("canvas");
     canvas.width = 3840;

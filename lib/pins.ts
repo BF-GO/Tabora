@@ -7,7 +7,7 @@ import {
   type Link,
 } from "./model.ts";
 
-// Только точное старое название превращает группу в панель закреплений.
+// В старых версиях группу для закреплений можно распознать только по названию.
 export function quickAccess(group: Group) {
   return /^быстрый\s+доступ$/iu.test(group.name.trim());
 }

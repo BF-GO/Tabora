@@ -296,10 +296,12 @@ export function Board({
             <span>{t.counts(groupCount, linkCount)}</span>
             <span>
               {editing ? (
-                t.exitHint
+                <>
+                  <kbd>Esc</kbd> {t.finishEditing}
+                </>
               ) : (
                 <>
-                  <kbd>/</kbd> {t.search}　 <kbd>Alt</kbd> {t.shortcut}
+                  <kbd>/</kbd> {t.search} <kbd>Alt</kbd> {t.shortcut}
                 </>
               )}
             </span>
