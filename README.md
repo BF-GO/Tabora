@@ -6,7 +6,14 @@ Tabora заменяет страницу новой вкладки в Chrome, Ed
 
 Интерфейс доступен на русском, английском и финском.
 
-[Установка и обновление](docs/user-guide.md#установка) · [Резервные копии](docs/user-guide.md#резервные-копии) · [Синхронизация](docs/user-guide.md#синхронизация)
+## Скачать Tabora
+
+- [Chrome, Edge и Brave (ZIP)](https://github.com/BF-GO/Tabora/releases/latest/download/tabora-chrome.zip)
+- [Firefox 140 и новее (ZIP для временной установки)](https://github.com/BF-GO/Tabora/releases/latest/download/tabora-firefox.zip)
+
+Распакуй архив в постоянную папку и [подключи расширение](docs/user-guide.md#установка). Если Tabora уже установлена, [обнови её в прежней папке](docs/user-guide.md#обновление).
+
+[Все версии](https://github.com/BF-GO/Tabora/releases) · [Резервные копии](docs/user-guide.md#резервные-копии) · [Синхронизация](docs/user-guide.md#синхронизация)
 
 ## Собрать расширение
 
@@ -29,6 +36,12 @@ npm run build
 | `npm run build` | Собирает расширение для Chrome, Edge и Brave в `.output/chrome-mv3` |
 | `npm run firefox` | Собирает расширение для [Firefox](docs/user-guide.md#firefox) в `.output/firefox-mv3` |
 | `npm run package` | Готовит архивы в `.output` |
+
+## Как выпустить новую версию
+
+[GitHub Actions](.github/workflows/build.yml) проверяет типы, запускает тесты и собирает оба архива при изменениях в `main` и в запросах на слияние. Тестовые сборки доступны на [странице запусков](https://github.com/BF-GO/Tabora/actions/workflows/build.yml) семь дней.
+
+Обнови версию в `package.json` и `package-lock.json`. Когда изменения попадут в `main` и пройдут проверки, поставь на этот коммит тег вида `vX.Y.Z` и отправь его на GitHub. Номер после `v` должен совпадать с версией пакета. GitHub Actions заново проверит сборку и опубликует оба ZIP в [релизах](https://github.com/BF-GO/Tabora/releases).
 
 ## Где менять код
 

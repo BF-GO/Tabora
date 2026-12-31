@@ -6,7 +6,14 @@ Tabora replaces the new tab page in Chrome, Edge, Brave and Firefox. Organise li
 
 Tabora opens in Russian the first time you use it. Click the sliders icon in the top right (**Настройки**). Under **Внешний вид** → **Язык**, choose **English** and click **Сохранить**. Finnish is also available as **Suomi**.
 
-[Installation](docs/user-guide.en.md#installation) · [Updating Tabora](docs/user-guide.en.md#updating-tabora) · [Backups](docs/user-guide.en.md#backups) · [Sync](docs/user-guide.en.md#sync)
+## Download Tabora
+
+- [Chrome, Edge and Brave (ZIP)](https://github.com/BF-GO/Tabora/releases/latest/download/tabora-chrome.zip)
+- [Firefox 140 or later (ZIP for temporary installation)](https://github.com/BF-GO/Tabora/releases/latest/download/tabora-firefox.zip)
+
+Extract the ZIP to a folder you can leave in place, then [install the extension](docs/user-guide.en.md#installation). If you already use Tabora, [update it in the same folder](docs/user-guide.en.md#updating-tabora).
+
+[All releases](https://github.com/BF-GO/Tabora/releases) · [Backups](docs/user-guide.en.md#backups) · [Sync](docs/user-guide.en.md#sync)
 
 ## Build the extension
 
@@ -29,6 +36,12 @@ For a first install in Chrome, open `chrome://extensions`, turn on **Developer m
 | `npm run build` | Builds the Chrome, Edge and Brave extension in `.output/chrome-mv3` |
 | `npm run firefox` | Builds the [Firefox extension](docs/user-guide.en.md#firefox) in `.output/firefox-mv3` |
 | `npm run package` | Creates ZIP archives in `.output` |
+
+## Publish a release
+
+[GitHub Actions](.github/workflows/build.yml) checks types, runs the unit tests and builds both ZIP files on pushes to `main` and on pull requests. You can download test builds from the [workflow runs](https://github.com/BF-GO/Tabora/actions/workflows/build.yml) for seven days.
+
+Update the version in `package.json` and `package-lock.json`. Once the commit is on `main` and the checks pass, tag that commit as `vX.Y.Z` and push the tag to GitHub. The number after `v` must match the package version. GitHub Actions runs the checks again and publishes both ZIP files on the [releases page](https://github.com/BF-GO/Tabora/releases).
 
 ## Where to make changes
 

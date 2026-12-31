@@ -10,7 +10,9 @@ To save your first site, choose **Add** → **Link**. Enter a name and URL, then
 
 ## Installation
 
-If you downloaded the source code from GitHub, [build the extension](../README.en.md#build-the-extension) first. If you have a ZIP file built for your browser, extract it to a folder you can leave in place.
+Download the ZIP for [Chrome, Edge and Brave](https://github.com/BF-GO/Tabora/releases/latest/download/tabora-chrome.zip) or [Firefox](https://github.com/BF-GO/Tabora/releases/latest/download/tabora-firefox.zip). Extract it to a folder you can leave in place. You should see `manifest.json` in that folder.
+
+GitHub's **Source code** archives contain the project files. Use the browser downloads above or [build the extension from source](../README.en.md#build-the-extension).
 
 ### Chrome, Edge and Brave
 
@@ -32,8 +34,9 @@ To try Tabora in Firefox 140 or later, open `about:debugging#/runtime/this-firef
 Keep the extension installed. Removing it can erase your local data.
 
 1. In Tabora, open **Settings** → **Data** → **Download JSON**. Save the backup outside the extension folder.
-2. Replace the files in the same folder or rebuild from source. In Chrome, open `chrome://extensions` and click the reload icon on the Tabora card.
-3. Open a new tab and check your links. If they're all there, keep the backup for later. Importing it now would duplicate your groups.
+2. [Download the new ZIP](#installation) and extract it to the same folder, replacing the existing files. If you build Tabora from source, run the build again instead. In either case, check that `manifest.json` is still in the same place.
+3. In Chrome, open `chrome://extensions` and click the reload icon on the Tabora card.
+4. Open a new tab and check your links. If they're all there, keep the backup for later. Importing it now would duplicate your groups.
 
 If you're upgrading from the earlier extension called “Ссылки”, keep its original folder. Tabora uses the same extension ID and database. Update all your devices to version 0.3.0 or later before creating sections, choosing icons manually or changing the default for opening links in new tabs. Version 0.2.2 can't read the newer sync format.
 
